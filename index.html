@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نارنج | مطعم عربي فاخر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" data-page="home" aria-label="نارنج الرئيسية">
+        <span class="brand-mark">ن</span>
+        <span>
+          <strong>نارنج</strong>
+          <small>مطعم عربي فاخر</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#home" data-page="home">الرئيسية</a>
+        <a href="#menu" data-page="menu">القائمة</a>
+        <a href="#meal" data-page="meal">تفاصيل وجبة</a>
+        <a href="#about" data-page="about">من نحن</a>
+        <a href="#contact" data-page="contact">تواصل</a>
+      </div>
+
+      <a class="nav-cta" href="#reservation">احجز طاولة</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-view active" id="page-home" data-view="home">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">نكهات عربية بلمسة عصرية</p>
+          <h1>نارنج</h1>
+          <p class="hero-copy">تجربة طعام فاخرة تجمع بين دفء الضيافة العربية، وصفات الشيف الخاصة، وأجواء ليلية راقية في قلب المدينة.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#menu" data-page="menu">استكشف القائمة</a>
+            <a class="btn ghost" href="#reservation">احجز الآن</a>
+          </div>
+          <div class="hero-stats" aria-label="إحصائيات المطعم">
+            <span><strong>4.9</strong> تقييم الضيوف</span>
+            <span><strong>32</strong> طبق مميز</span>
+            <span><strong>12</strong> عاماً من الخبرة</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">اختيارات الشيف</p>
+          <h2>وجبات مميزة</h2>
+        </div>
+        <div class="meal-grid featured-meals" aria-label="الوجبات المميزة"></div>
+      </section>
+
+      <section class="section categories-band">
+        <div class="section-heading reveal">
+          <p class="eyebrow">تصنيفات</p>
+          <h2>اختر مزاجك اليوم</h2>
+        </div>
+        <div class="category-grid">
+          <button class="category-card" type="button" data-category="burger">
+            <span>برجر</span>
+            <small>لحم معتق وصلصات خاصة</small>
+          </button>
+          <button class="category-card" type="button" data-category="pizza">
+            <span>بيتزا</span>
+            <small>عجينة مخمرة وفرن حجري</small>
+          </button>
+          <button class="category-card" type="button" data-category="chicken">
+            <span>دجاج</span>
+            <small>تتبيلات شرقية وغربية</small>
+          </button>
+          <button class="category-card" type="button" data-category="drinks">
+            <span>مشروبات</span>
+            <small>موكتيلات وقهوة عربية</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="section offer-section">
+        <div class="offer-card reveal">
+          <div>
+            <p class="eyebrow">عرض نهاية الأسبوع</p>
+            <h2>وليمة نارنج لشخصين</h2>
+            <p>طبق رئيسي فاخر، مقبلات ساخنة، مشروبان، وحلوى عربية محضرة يومياً.</p>
+          </div>
+          <div class="offer-price">
+            <span>خصم</span>
+            <strong>25%</strong>
+          </div>
+          <a class="btn primary" href="#reservation">احجز العرض</a>
+        </div>
+      </section>
+
+      <section class="section reviews-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">آراء العملاء</p>
+          <h2>ضيافة يتذكرها الضيوف</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>الأجواء فاخرة والبرجر العربي كان مختلفاً جداً. الخدمة دقيقة من أول لحظة.</p>
+            <strong>سارة المنصور</strong>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>مكان مثالي لعشاء عمل أو مناسبة خاصة. البيتزا الشرقية تستحق التجربة.</p>
+            <strong>مازن الحربي</strong>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>تفاصيل جميلة في التقديم، والمشروبات منعشة جداً. سأعود بالتأكيد.</p>
+            <strong>ليان عادل</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reservation-section" id="reservation">
+        <div class="reservation-copy reveal">
+          <p class="eyebrow">الحجز الإلكتروني</p>
+          <h2>طاولتك جاهزة لتجربة لا تُنسى</h2>
+          <p>اختر الوقت وعدد الضيوف، وسيؤكد فريق الاستقبال الحجز برسالة قصيرة.</p>
+        </div>
+        <form class="reservation-form reveal">
+          <label>
+            الاسم الكامل
+            <input type="text" name="name" placeholder="مثال: أحمد خالد" required>
+          </label>
+          <label>
+            رقم الهاتف
+            <input type="tel" name="phone" placeholder="05xxxxxxxx" required>
+          </label>
+          <label>
+            التاريخ
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            الوقت
+            <input type="time" name="time" required>
+          </label>
+          <label>
+            عدد الضيوف
+            <select name="guests" required>
+              <option value="">اختر العدد</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6+</option>
+            </select>
+          </label>
+          <button class="btn primary" type="submit">إرسال الحجز</button>
+          <p class="form-message" role="status"></p>
+        </form>
+      </section>
+    </section>
+
+    <section class="page-view" id="page-menu" data-view="menu">
+      <section class="page-hero menu-hero">
+        <div class="page-hero-inner reveal">
+          <p class="eyebrow">القائمة</p>
+          <h1>أطباق مختارة بعناية</h1>
+          <p>من البرجر الفاخر إلى البيتزا الشرقية والدجاج المتبل والمشروبات المنعشة.</p>
+        </div>
+      </section>
+      <section class="section menu-section">
+        <div class="menu-tabs" aria-label="تصنيف القائمة">
+          <button class="active" type="button" data-filter="all">الكل</button>
+          <button type="button" data-filter="burger">برجر</button>
+          <button type="button" data-filter="pizza">بيتزا</button>
+          <button type="button" data-filter="chicken">دجاج</button>
+          <button type="button" data-filter="drinks">مشروبات</button>
+        </div>
+        <div class="meal-grid menu-meals" aria-label="أطباق القائمة"></div>
+      </section>
+    </section>
+
+    <section class="page-view" id="page-meal" data-view="meal">
+      <section class="meal-detail-shell">
+        <div class="meal-detail-image reveal" aria-hidden="true"></div>
+        <article class="meal-detail-content reveal">
+          <p class="eyebrow meal-detail-category">تفاصيل الوجبة</p>
+          <h1 class="meal-detail-title">برجر نارنج الملكي</h1>
+          <p class="meal-detail-desc"></p>
+          <div class="detail-meta">
+            <span class="meal-detail-price"></span>
+            <span class="meal-detail-time"></span>
+            <span class="meal-detail-rating"></span>
+          </div>
+          <div class="detail-block">
+            <h2>المكونات</h2>
+            <ul class="ingredients-list"></ul>
+          </div>
+          <div class="detail-actions">
+            <a class="btn primary" href="#reservation">احجز لتجربتها</a>
+            <a class="btn ghost" href="#menu" data-page="menu">عودة للقائمة</a>
+          </div>
+        </article>
+      </section>
+    </section>
+
+    <section class="page-view" id="page-about" data-view="about">
+      <section class="page-hero about-hero">
+        <div class="page-hero-inner reveal">
+          <p class="eyebrow">من نحن</p>
+          <h1>نصنع ضيافة عربية بروح عالمية</h1>
+          <p>بدأ نارنج كمطبخ شغوف بالمكونات الطازجة، وأصبح اليوم وجهة تجمع بين الفخامة، البساطة، والنكهة الصادقة.</p>
+        </div>
+      </section>
+      <section class="section about-story">
+        <div class="story-image reveal"></div>
+        <div class="story-copy reveal">
+          <p class="eyebrow">قصتنا</p>
+          <h2>كل طبق يحمل حكاية</h2>
+          <p>نختار المكونات يومياً، نطوّر الوصفات داخل مطبخ مفتوح، ونقدم الطعام بإيقاع يليق بعشاء مريح أو احتفال خاص. فلسفتنا واضحة: جودة عالية، تفاصيل أنيقة، وتجربة سهلة من الحجز حتى آخر رشفة قهوة.</p>
+          <div class="values">
+            <span>مكونات طازجة</span>
+            <span>فريق شيف محترف</span>
+            <span>خدمة راقية</span>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="page-view" id="page-contact" data-view="contact">
+      <section class="page-hero contact-hero">
+        <div class="page-hero-inner reveal">
+          <p class="eyebrow">تواصل معنا</p>
+          <h1>يسعدنا استقبالكم</h1>
+          <p>للحجوزات الخاصة، المناسبات، أو أي استفسار عن القائمة والخدمات.</p>
+        </div>
+      </section>
+      <section class="section contact-layout">
+        <div class="contact-info reveal">
+          <h2>معلومات التواصل</h2>
+          <p><strong>العنوان:</strong> شارع التحلية، الرياض</p>
+          <p><strong>الهاتف:</strong> 9200 445 88</p>
+          <p><strong>البريد:</strong> hello@naranj.example</p>
+          <p><strong>الأوقات:</strong> يومياً من 1 ظهراً حتى 1 بعد منتصف الليل</p>
+        </div>
+        <form class="contact-form reveal">
+          <label>
+            الاسم
+            <input type="text" placeholder="اسمك" required>
+          </label>
+          <label>
+            البريد الإلكتروني
+            <input type="email" placeholder="name@email.com" required>
+          </label>
+          <label>
+            الرسالة
+            <textarea rows="5" placeholder="اكتب رسالتك هنا" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">إرسال الرسالة</button>
+          <p class="form-message" role="status"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a class="brand footer-brand" href="#home" data-page="home">
+          <span class="brand-mark">ن</span>
+          <span>
+            <strong>نارنج</strong>
+            <small>مطعم عربي فاخر</small>
+          </span>
+        </a>
+        <p>مطعم عصري بنكهة عربية، مصمم للحظات العشاء الهادئة والاحتفالات الراقية.</p>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <a href="#menu" data-page="menu">القائمة</a>
+        <a href="#about" data-page="about">من نحن</a>
+        <a href="#contact" data-page="contact">تواصل</a>
+      </div>
+      <div>
+        <h3>تابعنا</h3>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">X</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 نارنج. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
